@@ -4,8 +4,7 @@ An interactive business intelligence dashboard built using **Excel data** to ana
 
 ## Dashboard Preview
 
-![Blinkit Dashboard Preview]([./assets/dashboard-preview.png](https://github.com/hetpanchal20/Blinkit_Dashboard/blob/main/snapshot%20of%20blinkit_dashboard.png))
-
+![Blinkit Dashboard Preview](https://github.com/hetpanchal20/Blinkit_Dashboard/blob/main/snapshot%20of%20blinkit_dashboard.png)
 > *Note: The preview image above shows a sample filtered view (`Outlet Location Type: Tier 2` | `Outlet Size: Small` | `Item Type: Dairy`). All filters can be adjusted interactively in the dashboard.*
 
 ## Project Overview
